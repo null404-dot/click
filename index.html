@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <label id="4">0</label>
+    <button  id="1">click to add</button>
+    <button id="2">click to min</button>
+    <button id="3">click to move</button>
+</head>
+<body>
+    <script>
+        const o=document.getElementById("1")
+        const t=document.getElementById("2")
+        const th=document.getElementById("3")
+        const fr=document.getElementById("4")
+        let count=0;
+        o.onclick=function(){
+            count++
+            fr.textContent=count
+        }
+        t.onclick=function(){
+            count--
+            fr.textContent=count
+        }
+        th.onclick=function(){
+            count=0
+            fr.textContent=count
+        }
+    </script>
+    
+</body>
+</html>
